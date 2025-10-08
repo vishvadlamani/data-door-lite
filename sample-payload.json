@@ -1,0 +1,11 @@
+{
+  "id": 123456,
+  "title": "Test Product",
+  "variants": [
+    {
+      "id": 789012,
+      "price": "19.99",
+      "sku": "TEST-PRODUCT-001"
+    }
+  ]
+}
